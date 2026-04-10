@@ -1,0 +1,26 @@
+[
+  {
+    "id": "word_001_blaan_fyeo",
+    "language_family": "Blaan",
+    "specific_dialect": "Koronadal Blaan",
+    "orthography": "Fyeo",
+    "audio_url": "audio/blaan/fyeo_speaker1.mp3",
+    "ipa_guess": "/fʲɜʔ/",
+    "english_gloss": "Good / Beautiful",
+    "tagalog_gloss": "Mabuti / Maganda",
+    "cultural_note": "Among the Blaan, 'Fyeo' is often said during the 'Lingon' offering ritual to invite positive spirits.",
+    "contributor": "Bai Fraidelyn Samal Dani (Archival Reference)"
+  },
+  {
+    "id": "word_002_higaonon_maayad",
+    "language_family": "Higaonon",
+    "specific_dialect": "Higaonon of Bukidnon",
+    "orthography": "Maayad",
+    "audio_url": "audio/higaonon/maayad_speaker1.mp3",
+    "ipa_guess": "/ma.a.jad/",
+    "english_gloss": "Good",
+    "tagalog_gloss": "Mabuti",
+    "cultural_note": "A common greeting among Higaonon people to signify well-being.",
+    "contributor": "Higaonon Elder (Field Research)"
+  }
+]
